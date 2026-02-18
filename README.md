@@ -2,6 +2,7 @@
 
 > Based on the [Adafruit guide](https://learn.adafruit.com/build-your-own-sparc-with-qemu-and-solaris) by Matt G.  
 > This guide runs **Solaris 2.6 (SunOS 5.6, 1997)** on a emulated SPARCstation 5 via QEMU.
+> A Typst-formatted version is also available in `guide.typ`
 
 ---
 
